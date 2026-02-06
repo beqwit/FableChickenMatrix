@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Fable">
+      <UniqueIdentifier>{77b60d0a-ef1b-423b-96ad-91d4a4968f47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Fable">
+      <UniqueIdentifier>{89a440e4-f57d-4e5e-b59e-0f143fcd9ad1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="core.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Fable\CThing.h">
+      <Filter>Header Files\Fable</Filter>
+    </ClInclude>
+    <ClInclude Include="Fable\CTCBase.h">
+      <Filter>Header Files\Fable</Filter>
+    </ClInclude>
+    <ClInclude Include="Fable\FCore.h">
+      <Filter>Header Files\Fable</Filter>
+    </ClInclude>
+    <ClInclude Include="fable\CGameDefinitionManager.h">
+      <Filter>Header Files\Fable</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Fable\CThing.cpp">
+      <Filter>Source Files\Fable</Filter>
+    </ClCompile>
+    <ClCompile Include="Fable\CTCBase.cpp">
+      <Filter>Source Files\Fable</Filter>
+    </ClCompile>
+    <ClCompile Include="Fable\FCore.cpp">
+      <Filter>Source Files\Fable</Filter>
+    </ClCompile>
+    <ClCompile Include="fable\CGameDefinitionManager.cpp">
+      <Filter>Source Files\Fable</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
